@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Quick test script for the agent service."""
 
+import os
 import requests
 from jose import jwt
 from datetime import datetime, timedelta
 
 # CvPrep JWT secret (from .env)
-CVPREP_JWT_SECRET = "k/OEvuD0cNP1fToKozO179T4I5shinDIjnyIKPRoiejEHtfSfN3FrXG2YCVS8/ik"
+CVPREP_JWT_SECRET = os.environ.get("CVPREP_JWT_SECRET", "")
 
 # StepMode JWT secret (from .env)
-STEPMODE_JWT_SECRET = "hihwowyioyu98348968934y89fyugcuwi78we8r67876486374y783y48978934f8hny3896r3fy8483bfy389y8br43ftw4yfiywr84w857bw4t7g5rg7gtb8t478gqwi47v85bv8b7y8w7by7winbknbc5b7ty778tyugw7d7ft7t84w8743t78hbioweioi84ybu4hfhowy9r8yswyfggododntbthyhrhhfuwinebtsjeemysikhidhhh78rfb3v7forihfgdkoeiudrhgftgugwudfdsuhuyidicsydudgugbudsi"
+STEPMODE_JWT_SECRET = os.environ.get("STEPMODE_JWT_SECRET", "")
 
 BASE_URL = "http://localhost:8000"
 
