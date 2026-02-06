@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "agent-service"
+version = "0.1.0"
+description = "Unified AI Agent Service for CvPrep and StepMode"
+authors = ["TechKnova"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+pydantic = "^2.5.0"
+pydantic-settings = "^2.1.0"
+openai = "^1.10.0"
+httpx = "^0.26.0"
+redis = "^5.0.0"
+supabase = "^2.3.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+sse-starlette = "^2.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.23.0"
+httpx = "^0.26.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
